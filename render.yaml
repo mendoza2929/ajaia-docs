@@ -1,0 +1,15 @@
+# Optional one-click deploy path for Render (free web service).
+# The service builds the Dockerfile and serves the app on $PORT.
+# Note: the JSON file store lives on the container filesystem, so data
+# resets on redeploy/restart on the free tier — mount a persistent disk
+# or migrate to Postgres for anything beyond a demo (see ARCHITECTURE.md).
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,6 @@
+TODO (submitter): record the walkthrough using WALKTHROUGH_SCRIPT.md
+(Loom or YouTube, unlisted, ~3-5 minutes) and replace this file's contents
+with the single video URL.
+
+Suggested flow: login as Maya -> create/edit/autosave -> upload a .md/.docx
+-> share as viewer/editor/revoke across accounts -> architecture & AI notes.
