@@ -8,7 +8,7 @@ Complete these three links before sending the assessment:
 
 - **Google Drive folder:** _TODO — paste the “Anyone with the link can view” Drive folder URL here and in the submission form._
 - **Live product URL:** _TODO — deploy the app and paste the public URL here and in the submission form._
-- **Walkthrough video:** _TODO — record the video and paste its unlisted Loom/YouTube URL here, in `VIDEO_LINK.txt`, and in the submission form._
+- **Walkthrough video:** https://files.catbox.moe/y8aj8d.mp4 (also in `VIDEO_LINK.txt`) — 4:13 narrated walkthrough covering the main flow, upload, sharing roles, architecture, AI workflow, and deliberate gaps
 
 ## Exactly what is included in this submission
 
@@ -132,7 +132,7 @@ No separate GitHub repository is required by the assessment brief. The complete 
 ## Final pre-submission checklist for Reuel
 
 - [ ] Deploy the application and insert the live URL above
-- [ ] Record the walkthrough video and insert its URL above and in `VIDEO_LINK.txt`
+- [x] Record the walkthrough video and insert its URL above and in `VIDEO_LINK.txt`
 - [ ] Upload the clean submission folder to Google Drive
 - [ ] Set Google Drive sharing to **Anyone with the link → Viewer**
 - [ ] Paste the Google Drive, live product, and video links into the assessment form
