@@ -8,7 +8,7 @@ services or API keys needed.
 
 **Live demo:** https://ajaia-docs-pusi.onrender.com/ ·
 **Repository:** https://github.com/mendoza2929/ajaia-docs ·
-**Walkthrough video:** https://github.com/mendoza2929/ajaia-docs/releases/download/submission-v1/ajaia-docs-walkthrough.mp4
+**Walkthrough video:** https://drive.google.com/file/d/14B56gZ1dQovfGXLnh0XqKyERKvLrHp8f/view?usp=sharing
 
 ## Quick start
 
