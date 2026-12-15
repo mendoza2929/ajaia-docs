@@ -7,7 +7,7 @@ Submitted by: Reuel Mendoza
 This submission is this GitHub repository: https://github.com/mendoza2929/ajaia-docs
 
 - Live app: https://ajaia-docs-pusi.onrender.com/
-- Walkthrough video: https://github.com/mendoza2929/ajaia-docs/releases/download/submission-v1/ajaia-docs-walkthrough.mp4 (also in `VIDEO_LINK.txt`; the file is attached to GitHub Release `submission-v1`)
+- Walkthrough video: https://drive.google.com/file/d/14B56gZ1dQovfGXLnh0XqKyERKvLrHp8f/view?usp=sharing (also in `VIDEO_LINK.txt`; backup copy attached to GitHub Release `submission-v1`)
 
 Note: the free Render plan sleeps when idle, so the first load can take about a minute. That is normal.
 
