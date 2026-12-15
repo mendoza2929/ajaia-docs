@@ -8,6 +8,8 @@ This submission is this GitHub repository: https://github.com/mendoza2929/ajaia-
 
 - Live app: https://ajaia-docs-pusi.onrender.com/
 - Walkthrough video: https://drive.google.com/file/d/14B56gZ1dQovfGXLnh0XqKyERKvLrHp8f/view?usp=sharing (also in `VIDEO_LINK.txt`; backup copy attached to GitHub Release `submission-v1`)
+- AI workflow note: https://github.com/mendoza2929/ajaia-docs/blob/main/AI_WORKFLOW.md
+- Architecture note: https://github.com/mendoza2929/ajaia-docs/blob/main/ARCHITECTURE.md
 
 Note: the free Render plan sleeps when idle, so the first load can take about a minute. That is normal.
 
