@@ -1,5 +1,6 @@
 node_modules/
 dist/
+videos/
 data/db.json
 data/db.json.tmp
 .env
