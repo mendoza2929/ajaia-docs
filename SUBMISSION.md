@@ -1,138 +1,100 @@
 # Ajaia Docs — Submission
 
-**Submitted by:** Reuel Mendoza
+Submitted by: Reuel Mendoza
 
-## Submission links
+## Links
 
-Complete these three links before sending the assessment:
+- Live app: https://ajaia-docs-pusi.onrender.com/
+- Walkthrough video: [PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]
+- Google Drive folder: [PASTE YOUR GOOGLE DRIVE FOLDER LINK HERE]
 
-- **Google Drive folder:** _TODO — paste the “Anyone with the link can view” Drive folder URL here and in the submission form._
-- **Live product URL:** https://ajaia-docs-pusi.onrender.com/ (Render, Docker deployment; free tier may take ~1 minute to wake on first load)
-- **Walkthrough video:** https://gofile.io/d/PGcpHN1Z (also in `VIDEO_LINK.txt`) — 4:13 narrated walkthrough covering the main flow, upload, sharing roles, architecture, AI workflow, and deliberate gaps
+Note: the free Render plan sleeps when idle, so the first load can take about a minute. That is normal.
 
-## Exactly what is included in this submission
+## What is inside this submission
 
-| Included item | Description |
-|---|---|
-| `README.md` | Setup/run instructions, seeded accounts, features, deployment, and limitations |
-| `ARCHITECTURE.md` | Architecture and product/engineering tradeoffs, what's working, incomplete, and next |
-| `AI_WORKFLOW.md` | AI tools used, where AI helped, what was changed/rejected, and verification |
-| `SUBMISSION.md` | This submission manifest |
-| `VIDEO_LINK.txt` | Walkthrough video URL (to be completed before submitting) |
-| `WALKTHROUGH_SCRIPT.md` | Optional 3–5 minute walkthrough script and shot list |
-| `PLAN.md` | Optional delivery plan written before implementation |
-| `client/` | React + Vite + TypeScript client source code |
-| `server/` | Express API source code and automated integration tests |
-| `scripts/` | Cross-platform local development runner |
-| `package.json` | Project scripts and dependencies |
-| `package-lock.json` | Locked dependency versions for reproducible installation |
-| `vite.config.ts` | Vite development and production build configuration |
-| `tsconfig.json` | TypeScript configuration |
-| `Dockerfile` | Single-container production deployment definition |
-| `render.yaml` | Optional Render deployment blueprint |
-| `.dockerignore` | Docker build exclusions |
-| `.gitignore` | Generated/local file exclusions |
+- `README.md` — how to run the project, demo accounts, and features
+- `ARCHITECTURE.md` — how the app is built, my tradeoffs, and what I would do next
+- `AI_WORKFLOW.md` — how I used AI help, what I changed, and how I checked the work
+- `SUBMISSION.md` — this file
+- `VIDEO_LINK.txt` — walkthrough video link (same as above)
+- `WALKTHROUGH_SCRIPT.md` — script I used for the video
+- `PLAN.md` — my plan before I started coding
+- `client/` — frontend code (React + Vite + TypeScript)
+- `server/` — backend code (Express) and automated tests
+- `scripts/` — script that runs the frontend and backend together for local development
+- `package.json` and `package-lock.json` — dependencies and scripts
+- `vite.config.ts`, `tsconfig.json` — build and TypeScript settings
+- `Dockerfile`, `render.yaml` — deployment files for Render
 
-## Reviewer accounts
+## Demo accounts
 
-Password for all seeded accounts: **`demo1234`**
+Password for all accounts: `demo1234`
 
-| User | Email | Reviewer purpose |
-|---|---|---|
-| Maya Chen | `maya@ajaia.demo` | Owns “Welcome to Ajaia Docs”; viewer on Daniel's document |
-| Daniel Osei | `daniel@ajaia.demo` | Owns “Q3 Roadmap notes”; editor on Maya's document |
-| Priya Nair | `priya@ajaia.demo` | Owns a template and has no access to the other seeded documents |
+- Maya Chen — maya@ajaia.demo — owns "Welcome to Ajaia Docs", viewer on Daniel's doc
+- Daniel Osei — daniel@ajaia.demo — owns "Q3 Roadmap notes", editor on Maya's doc
+- Priya Nair — priya@ajaia.demo — owns a template, has no access to the other docs
 
-## How to evaluate
+## How to check the app
 
-### Live deployment
+On the live link:
 
-1. Open the live product URL above.
-2. Log in as Maya Chen.
-3. Create a document, apply formatting, and confirm that it autosaves.
-4. Refresh the document and confirm the content remains.
-5. Upload a `.txt`, `.md`, or `.docx` file and confirm it opens as an editable document.
-6. Share the document with Daniel Osei as a viewer, then log in as Daniel and confirm it is read-only.
-7. Promote Daniel to editor as the owner and confirm he can edit.
-8. Revoke Daniel's access and confirm the document disappears from his account.
+1. Log in as Maya.
+2. Make a new document. Type something and try bold, italic, headings, and lists. Watch the "Saved" status.
+3. Refresh the page. The content should still be there.
+4. Upload a .txt, .md, or .docx file. It becomes a new editable document.
+5. Open "Welcome to Ajaia Docs" and click Share. Change Daniel to viewer, then log in as Daniel and open the doc. It is read-only.
+6. As Maya, change Daniel back to editor. He can edit now, but he still cannot share or delete.
+7. As Maya, remove Daniel. The doc disappears from his list.
 
-### Local evaluation
-
-Requirements: **Node.js 20 or newer**.
+On your own machine (needs Node.js 20 or newer):
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open <http://localhost:5173>.
+Open http://localhost:5173
 
-Production mode:
-
-```bash
-npm run build
-npm start
-```
-
-Then open <http://localhost:8080>.
-
-Automated tests:
+To run the tests:
 
 ```bash
 npm test
 ```
 
-## Assessment coverage
+## What the app can do
 
-- Create, rename, open, save, and delete documents
-- Rich text: bold, italic, underline, strikethrough, headings, paragraphs, bullet lists, numbered lists, undo, and redo
-- Autosave with visible save status
-- Upload `.txt`, `.md`, and `.docx` files (maximum 10 MB) as editable documents
-- Owner-controlled sharing with viewer and editor roles
-- Server-side sharing/permission enforcement
-- Separate owned and shared document lists
-- Persistence across refreshes and restarts
-- Validation and error handling
-- Automated integration tests
-- Markdown export as the stretch feature
+- Create, rename, open, save (autosave), and delete documents
+- Bold, italic, underline, strikethrough, headings, bullet and numbered lists, undo/redo
+- Upload .txt, .md, and .docx files (max 10 MB) and turn them into editable documents
+- Share documents with viewer or editor roles; the server enforces this, not just the UI
+- Separate lists for "Mine" and "Shared with me"
+- Data stays after refresh/restart (JSON file store)
+- Export a document as Markdown
 
-## Working, incomplete, and next steps
+## What I did not finish on purpose
 
-### Working
+I had limited time, so I focused on a complete core flow instead of many half-finished features. Not included:
 
-The features listed above are implemented end to end, including authentication with seeded users, document persistence, file conversion, sharing permissions, Markdown export, automated tests, and deployment configuration.
+- Real-time co-editing (if two people edit at the same time, the last save wins)
+- Comments and version history
+- Sign-up, password reset, or OAuth login (only the seeded demo accounts)
+- Images inside .docx files (text and structure are kept, images are dropped)
+- Full Markdown support on import (only headings, lists, quotes, bold/italic/code)
+- A production database (I used a JSON file because it is simple and runs anywhere)
 
-### Intentionally incomplete
+With 2 to 4 more hours I would add version history, move the JSON store to SQLite, and add conflict handling for simultaneous edits.
 
-- No real-time collaborative editing; simultaneous saves use last-write-wins
-- No comments, suggestions, or version history
-- No public sign-up, password reset, or OAuth
-- `.docx` images and some complex formatting are not preserved
-- Markdown import supports a predictable subset rather than full CommonMark
-- The JSON file store is intended for single-process/demo deployment
+## AI use
 
-### Next with 2–4 more hours
+I used an AI coding assistant (Muse in OpenCode) to help draft code, converters, tests, and docs faster. I reviewed the output, changed or removed parts I did not agree with, and checked everything with automated tests and by running the app. Details are in `AI_WORKFLOW.md`.
 
-1. Add document version history.
-2. Add presence and conflict handling, or real-time collaboration.
-3. Migrate the JSON store to SQLite/Postgres behind the existing store interface.
-4. Add account sign-up, recovery, and login rate limiting.
+## Files I did not include
 
-## Files intentionally not included
+These are generated on my machine and are not needed in Drive. The app recreates them:
 
-These generated or local-only artifacts are excluded from the Google Drive submission because reviewers can recreate them with the instructions above:
+- `node_modules/` — from `npm install`
+- `dist/` — from `npm run build`
+- `data/db.json` — created on first run with the demo accounts
+- `.git/` — local Git history
 
-- `node_modules/`
-- `dist/`
-- `data/db.json`
-- `.git/`
-
-No separate GitHub repository is required by the assessment brief. The complete source code is included in this submission folder.
-
-## Final pre-submission checklist for Reuel
-
-- [x] Deploy the application and insert the live URL above
-- [x] Record the walkthrough video and insert its URL above and in `VIDEO_LINK.txt`
-- [ ] Upload the clean submission folder to Google Drive
-- [ ] Set Google Drive sharing to **Anyone with the link → Viewer**
-- [ ] Paste the Google Drive, live product, and video links into the assessment form
+A GitHub repo is not required by the brief, but my code is also pushed at https://github.com/mendoza2929/ajaia-docs

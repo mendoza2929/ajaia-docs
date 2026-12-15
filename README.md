@@ -1,9 +1,10 @@
 # Ajaia Docs — Collaborative Document Editor
 
-A lightweight Google Docs–inspired editor built as an AI-native full-stack
-assignment: create and edit rich-text documents, turn uploaded files into
-editable documents, and share them with viewer/editor roles. Everything runs
-locally with one `npm install`; no paid services or API keys are required.
+Hi, I'm Reuel Mendoza. This is Ajaia Docs, a small Google Docs–style editor
+I built for this assignment. You can create and edit documents, upload a
+.txt, .md, or .docx file and keep editing it, and share documents with
+viewer or editor roles. It runs locally with one `npm install` — no paid
+services or API keys needed.
 
 ## Quick start
 
