@@ -6,6 +6,10 @@ I built for this assignment. You can create and edit documents, upload a
 viewer or editor roles. It runs locally with one `npm install` — no paid
 services or API keys needed.
 
+**Live demo:** https://ajaia-docs-pusi.onrender.com/ ·
+**Repository:** https://github.com/mendoza2929/ajaia-docs ·
+**Walkthrough video:** https://github.com/mendoza2929/ajaia-docs/releases/download/submission-v1/ajaia-docs-walkthrough.mp4
+
 ## Quick start
 
 Requirements: **Node.js 20+** (developed on Node 24).

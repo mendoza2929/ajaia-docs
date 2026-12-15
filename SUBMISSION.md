@@ -4,9 +4,10 @@ Submitted by: Reuel Mendoza
 
 ## Links
 
+This submission is this GitHub repository: https://github.com/mendoza2929/ajaia-docs
+
 - Live app: https://ajaia-docs-pusi.onrender.com/
-- Walkthrough video: [PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]
-- Google Drive folder: [PASTE YOUR GOOGLE DRIVE FOLDER LINK HERE]
+- Walkthrough video: https://github.com/mendoza2929/ajaia-docs/releases/download/submission-v1/ajaia-docs-walkthrough.mp4 (also in `VIDEO_LINK.txt`; the file is attached to GitHub Release `submission-v1`)
 
 Note: the free Render plan sleeps when idle, so the first load can take about a minute. That is normal.
 
@@ -90,11 +91,11 @@ I used an AI coding assistant (Muse in OpenCode) to help draft code, converters,
 
 ## Files I did not include
 
-These are generated on my machine and are not needed in Drive. The app recreates them:
+These are generated on my machine and are not in the repository. The app recreates them:
 
 - `node_modules/` — from `npm install`
 - `dist/` — from `npm run build`
 - `data/db.json` — created on first run with the demo accounts
 - `.git/` — local Git history
 
-A GitHub repo is not required by the brief, but my code is also pushed at https://github.com/mendoza2929/ajaia-docs
+To run it yourself: `npm install` then `npm run dev` (see `README.md`). The walkthrough MP4 is not committed to git; it is attached to Release `submission-v1` so the video link above works from GitHub alone.
