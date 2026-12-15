@@ -8,7 +8,7 @@ Complete these three links before sending the assessment:
 
 - **Google Drive folder:** _TODO — paste the “Anyone with the link can view” Drive folder URL here and in the submission form._
 - **Live product URL:** https://ajaia-docs-pusi.onrender.com/ (Render, Docker deployment; free tier may take ~1 minute to wake on first load)
-- **Walkthrough video:** https://files.catbox.moe/y8aj8d.mp4 (also in `VIDEO_LINK.txt`) — 4:13 narrated walkthrough covering the main flow, upload, sharing roles, architecture, AI workflow, and deliberate gaps
+- **Walkthrough video:** https://gofile.io/d/PGcpHN1Z (also in `VIDEO_LINK.txt`) — 4:13 narrated walkthrough covering the main flow, upload, sharing roles, architecture, AI workflow, and deliberate gaps
 
 ## Exactly what is included in this submission
 
